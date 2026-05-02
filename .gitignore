@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# System folders and files
+[SYSTEM]/
+$RECYCLE.BIN/
+System Volume Information/
+desktop.ini
+*.lnk
+
+# Output and temp files
+*.bin
+*.txt
+!readme.txt
+*.der
+*.pvk
+*.pfx
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+
+# Word lock files
+~$*.doc
+~$*.docx
+
+# Ignore mimikatz to avoid antivirus and github issues
+**/mimikatz.exe
+mimikatz-master/
