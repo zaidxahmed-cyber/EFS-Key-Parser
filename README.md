@@ -2,8 +2,7 @@
 
 This repository contains a suite of tools, scripts, and a GUI application to extract File Encryption Keys (FEK) and Private Keys for Encrypting File System (EFS) files on Windows, allowing for both live and static acquisition and decryption of EFS-encrypted files.
 
-> **Note**: *EFSParser.zip Password:* `efs12345678`
-> **Important**: Disable any antivirus before extracting and running the files, as `mimikatz` is used for DPAPI and certificate extraction.
+> **Important**: Disable any antivirus before running the files, as `mimikatz` is used for DPAPI and certificate extraction.
 
 ## Project Structure
 
